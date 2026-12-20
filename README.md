@@ -8,11 +8,11 @@ Ingen inloggning, inget konto, ingen server – bara en webbsida som går att l�
 ### Rita på papper ✏️
 Skärmen är läraren och barnet ritar med blyerts på eget papper. Varje lektion går igenom
 mät med handen → hjälpformer (tryck löst) → kontur (tryck hårdare) → sudda → detaljer → skuggning.
-Lektioner: björnansikte, kaninansikte, uggla på en gren, en stark grön jätte som visar musklerna, en spindel i ett spindelnät och en prinsessa med krona. Lektionerna finns sist i `lessons.js` (`PAPER_LESSONS`).
+Lektioner: björnansikte, kaninansikte, uggla på en gren, en stark grön jätte som visar musklerna, en spindel i ett spindelnät, en prinsessa med krona och en jultomte med luva och skägg. Lektionerna finns sist i `lessons.js` (`PAPER_LESSONS`).
 
 ### Rita på skärmen 📱
 
-- 10 teckningar att lära sig (sol, fisk, blomma, glass, hus, katt, bil, raket, fjäril, krokodil) + **Rita fritt**
+- 11 teckningar att lära sig (sol, fisk, blomma, glass, hus, katt, bil, raket, fjäril, krokodil, jultomte) + **Rita fritt**
 - Varje steg visar med streckade linjer vad som ska ritas, och en röd linje visar hur man gör
 - Instruktionen läses upp på svenska med en naturlig röst (håll inne 🔊 för att stänga av/sätta på rösten)
 - Penna, färger, tre tjocklekar, sudd, ångra och rensa
